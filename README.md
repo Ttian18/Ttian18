@@ -11,6 +11,7 @@ Full-stack engineer specializing in scalable, AI-powered applications. I like bu
 - 🔭 Working on AI agents and developer tools
 - 🛠️ Building with **Java, TypeScript, React, Node.js, Python**
 - ☁️ Deploying on **AWS** and **GCP**
+- 🌐 More about my work: **[ttian18.github.io](https://ttian18.github.io)**
 
 ## Tech Stack
 
@@ -40,8 +41,8 @@ Full-stack engineer specializing in scalable, AI-powered applications. I like bu
 
 ## Projects
 
-- **[nextai-finance](https://github.com/Ttian18/nextai-finance)** — AI-powered finance app with spending analytics, receipt scanning, and restaurant recommendations
-- **[JobMaster](https://github.com/Ttian18/JobMaster)** — AI-powered job application toolkit — search, tailor resumes, apply, and track via email
+- **laiSpend** — Web and iPhone app that tracks spending from receipt photos with AI. I led the six-person team (private code)
+- **[Receipt Assistant](https://github.com/TINKPA/receipt-assistant)** — Open-source app that uses Claude to read receipts and store the results. Contributor, nine merged pull requests
 
 ## Open Source Contributions
 
